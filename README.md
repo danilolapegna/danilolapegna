@@ -15,9 +15,6 @@ I also write [Tech, AI & Life Quests](https://danilolapegna.substack.com), a wee
   <a href="https://www.linkedin.com/in/danilo-lapegna/">
     <img src="https://img.shields.io/badge/LinkedIn-danilo--lapegna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.wikidata.org/wiki/Q139593287">
-    <img src="https://img.shields.io/badge/Wikidata-Q139593287-006699?style=for-the-badge&logo=wikidata&logoColor=white" alt="Wikidata" />
-  </a>
 </p>
 
 ---
@@ -113,12 +110,11 @@ One newer project deals with a different failure: treating a statistical mark in
 
 - Site: [delightfulailabs.com](https://delightfulailabs.com), public calendar booking, async-first, no phone
 - LinkedIn: [danilo-lapegna](https://www.linkedin.com/in/danilo-lapegna/)
-- Wikidata: [Q139593287](https://www.wikidata.org/wiki/Q139593287)
 
 ### Find me elsewhere
 
 - [IndieHackers](https://indiehackers.com/danilolapegna), solopreneur community
-- [F6S](https://www.f6s.com/danilolapegna), founder profile
+- [F6S](https://www.f6s.com/member/danilo-lapegna), founder profile
 - [Sessionize](https://sessionize.com/danilo-lapegna/), speaker bio
 - [Gravatar](https://gravatar.com/danilolapegna), cross-platform avatar
 - [Newsletter](https://danilolapegna.substack.com), Tech, AI & Life Quests
