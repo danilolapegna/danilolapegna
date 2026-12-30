@@ -2,15 +2,15 @@
 
 Hi, I'm Danilo Lapegna. Amsterdam.
 
-I run [DL Solutions](https://danilolapegna.com), a one-person company. I help founders and companies, mostly in the EU, ship AI automations and agentic systems that keep working when nobody is watching. In parallel I build and operate my own products, which is where most of what I know about failure modes actually comes from. Advising on someone else's architecture teaches you a lot. Being on the hook for yours at 4am teaches you the rest.
+I run [Delightful AI Labs](https://delightfulailabs.com), an AI lab born in Amsterdam. I help founders and companies, mostly in the EU, ship AI automations and agentic systems that keep working when nobody is watching. In parallel I build and operate my own products, which is where most of what I know about failure modes actually comes from. Advising on someone else's architecture teaches you a lot. Being on the hook for yours at 4am teaches you the rest.
 
 Process comes before technology. That is the part most people skip.
 
 I also write [Tech, AI & Life Quests](https://danilolapegna.substack.com), a weekly builder newsletter with 4,000+ readers, where I think out loud about the boring side of building.
 
 <p align="center">
-  <a href="https://danilolapegna.com">
-    <img src="https://img.shields.io/badge/site-danilolapegna.com-1A1A2E?style=for-the-badge&labelColor=C9A84C&color=1A1A2E" alt="danilolapegna.com" />
+  <a href="https://delightfulailabs.com">
+    <img src="https://img.shields.io/badge/site-delightfulailabs.com-1A1A2E?style=for-the-badge&labelColor=C9A84C&color=1A1A2E" alt="delightfulailabs.com" />
   </a>
   <a href="https://www.linkedin.com/in/danilo-lapegna/">
     <img src="https://img.shields.io/badge/LinkedIn-danilo--lapegna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -46,11 +46,11 @@ I also write [Tech, AI & Life Quests](https://danilolapegna.substack.com), a wee
 
 **Hand me a project.** AI automations, MVPs, agentic systems and the cloud infrastructure under them. I map the thing, build it, automate the repetitive parts, then hand over something that runs without me in the loop.
 
-For the process behind this work: [Danilo Lapegna, AI automation (EN)](https://danilolapegna.com/ai-automation) · [Danilo Lapegna, automazioni AI (IT)](https://danilolapegna.com/automazioni-ai).
+For the process behind this work: [Danilo Lapegna, AI automation (EN)](https://delightfulailabs.com/ai-automation) · [Danilo Lapegna, automazioni AI (IT)](https://delightfulailabs.com/automazioni-ai).
 
 **Bring me a business doubt.** Sometimes the useful thing is not a build, it is one conversation with someone who has shipped this before and will tell you which of your three options is actually two.
 
-The current state of each project, with honest labels (in production, internal use, experiment, prototype), lives on [danilolapegna.com](https://danilolapegna.com). I keep it there rather than here, so that this page does not quietly go stale while I am busy building.
+The current state of each project, with honest labels (in production, internal use, experiment, prototype), lives on [delightfulailabs.com](https://delightfulailabs.com). I keep it there rather than here, so that this page does not quietly go stale while I am busy building.
 
 ---
 
@@ -66,7 +66,7 @@ All MIT. New entries land in that registry when something actually breaks and ge
 
 One newer project deals with a different failure: treating a statistical mark in AI-assisted text as a verdict about who had the idea.
 
-- **[Claude Watermark Toolkit](https://github.com/danilolapegna/claude-watermark-toolkit)**, *rebuild the text, preserve the thought*. A local-first, non-Anthropic toolkit for reconstructing text from claims and evidence instead of swapping random synonyms. It includes paths for non-technical writers, copyable prompts, an agent skill, fact protection, candidate comparison and experimental adaptive search. It does not pretend to reproduce Anthropic's private detector or promise a result it cannot verify. The reasoning and practical methods are also available as a native [English guide](https://danilolapegna.com/guides/claude-text-watermark-guide.html) and [Italian guide](https://danilolapegna.com/guides/guida-watermark-testi-claude.html).
+- **[Claude Watermark Toolkit](https://github.com/danilolapegna/claude-watermark-toolkit)**, *rebuild the text, preserve the thought*. A local-first, non-Anthropic toolkit for reconstructing text from claims and evidence instead of swapping random synonyms. It includes paths for non-technical writers, copyable prompts, an agent skill, fact protection, candidate comparison and experimental adaptive search. It does not pretend to reproduce Anthropic's private detector or promise a result it cannot verify. The reasoning and practical methods are also available as a native [English guide](https://delightfulailabs.com/guides/claude-text-watermark-guide.html) and [Italian guide](https://delightfulailabs.com/guides/guida-watermark-testi-claude.html).
 
 ---
 
@@ -82,7 +82,7 @@ One newer project deals with a different failure: treating a statistical mark in
 
 5. **A rule nobody can fail is not a rule.** Written guidance that asks people, or agents, to remember something has a measurable half-life of about a week. If it matters, it needs a command that fails when it is skipped.
 
-**Distill: experiments in using fewer AI tokens.** We're testing how much context we can remove while keeping the information an AI needs for a task. In one test, input fell by 78.4% and all ten checked facts survived, but the model also suggested an unsupported stopping rule. The [results and bilingual kit](https://danilolapegna.com/lab/distill-contesto-senza-perdere-fatti) include a worksheet, a worked example and the source documents. The kit is filled in manually; it isn't an automatic compressor, and we haven't established an overall cost saving.
+**Distill: experiments in using fewer AI tokens.** We're testing how much context we can remove while keeping the information an AI needs for a task. In one test, input fell by 78.4% and all ten checked facts survived, but the model also suggested an unsupported stopping rule. The [results and bilingual kit](https://delightfulailabs.com/lab/distill-contesto-senza-perdere-fatti) include a worksheet, a worked example and the source documents. The kit is filled in manually; it isn't an automatic compressor, and we haven't established an overall cost saving.
 
 ---
 
@@ -90,7 +90,7 @@ One newer project deals with a different failure: treating a statistical mark in
 
 - A "vibe-coding" influencer. I write code that runs at 4am for paying clients.
 <!-- leak-scan-allow: public business register identity, deliberately published so the claim is verifiable -->
-- A founder who rebrands every six months. DL Solutions is the same boring entity since 2017. Dutch ZZP, KvK 67250742, Amsterdam. You can verify it.
+- A founder who rebrands every six months. Same boring entity since 2017. Dutch ZZP, KvK 67250742, Amsterdam. You can verify it.
 - An "AI optimist" or "AI pessimist". Both positions are advertising.
 
 ---
@@ -111,7 +111,7 @@ One newer project deals with a different failure: treating a statistical mark in
 
 ### Reach me
 
-- Site: [danilolapegna.com](https://danilolapegna.com), public calendar booking, async-first, no phone
+- Site: [delightfulailabs.com](https://delightfulailabs.com), public calendar booking, async-first, no phone
 - LinkedIn: [danilo-lapegna](https://www.linkedin.com/in/danilo-lapegna/)
 - Wikidata: [Q139593287](https://www.wikidata.org/wiki/Q139593287)
 
